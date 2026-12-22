@@ -10,7 +10,7 @@ AKAZIK 的游戏工坊。仓库用来放可运行的游戏，以及共用的制�
 
 | 游戏 | 位置 | 状态 | 说明 |
 |---|---|---|---|
-| **山河来信 · 双城初遇** | [PA-MC 试玩](games/PA-MC-Crossing/README.md) | 核心预览 | 探索穗渡和砧岭，离开后再回来追一批货。需要正版 Minecraft Java 版与 Prism Launcher。 |
+| **山河来信 · 双城初遇** | [PA-MC 试玩](games/PA-MC-Crossing/README.md) | 核心预览 | 探索穗渡和砧岭，离开后再回来追一批货。只需自备正版 Minecraft Java 版账号。可由 Agent 从零准备 Prism。 |
 | **纸境 INKBOUND** | [`games/inkbound/`](games/inkbound) | 可玩 | 浏览器第一人称波次生存。蓝墨线稿，2–4 人同页联机。 |
 | **V-Tacit** | 仓库根目录（Godot 4.6） | 制作中 | VTuber 主题自走棋。14 名角色、10 条羁绊，主场景 `scenes/Game.tscn`。 |
 
