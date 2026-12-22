@@ -6,13 +6,13 @@
 
 | 人类说的 | 读并执行 | 本机可玩 |
 |---|---|---|
-| 双城初遇 / 山河来信 / PA-MC 试玩 / Crossing | [安装交接 · fdbcf83cbcb1](https://github.com/AKAZIK-py/AkazikGame-Studio/blob/crossing-v0.1.0-fdbcf83cbcb1/games/PA-MC-Crossing/HANDOFF.md) | Prism 独立实例。先安装核验，等玩家同意才启动。 |
+| 双城初遇 / 山河来信 / PA-MC 试玩 / Crossing | [从零安装 · fdbcf83cbcb1](games/PA-MC-Crossing/HANDOFF.md) | Prism 独立实例。先安装核验，等玩家同意才启动。 |
 | 纸境 / INKBOUND / inkbound | [`games/inkbound/HANDOFF.md`](games/inkbound/HANDOFF.md) | 是。固定 `http://127.0.0.1:8787` |
 | V-Tacit / 自走棋 / autochess | 本文「V-Tacit」一节 | 否。需要 Godot 4.6 编辑器，没有本地网页端口 |
 
 说不清玩哪个时先问一句，再进表。
 
-**双城初遇专用流程**　只执行表中固定版本的安装交接。同一版本的[本地文件](games/PA-MC-Crossing/HANDOFF.md)可供对照。跳过下方通用步骤，不自动开游戏或服务，不占端口，不查网页健康状态，不报本地 URL。安装并核验通过后才问「安装好了，要现在打开游戏吗？」。没有明确同意就停在这里。
+**双城初遇专用流程**　只按表中当前安装交接操作，使用其中固定的试玩包。无须预装 PCL、Minecraft 客户端、Java 或 Python。需要玩家本人的正版 Java 版账号。缺少 Prism 时先确认安装授权。跳过下方通用步骤，不自动开游戏或服务，不占端口，不查网页健康状态，不报本地 URL。安装并核验通过后才问「安装好了，要现在打开游戏吗？」。没有明确同意就停在这里。
 
 固定端口只属于上表。被占用且 `/health` 不是本游戏时停下，改口告诉人类，不要换端口。
 

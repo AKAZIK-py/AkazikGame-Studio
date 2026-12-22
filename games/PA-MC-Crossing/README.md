@@ -8,12 +8,16 @@
 
 由 AKAZIK-py 发布。免费试玩，模组保留所有权利。仅含原创玩家模组与实例配置。未附开发环境里的 14 项可选扩展、第三方光影或存档，画面、帧率和部分操作体验可能不同。需要正版 Minecraft Java 版及联网下载。公开包处于预览阶段，完整的正版登录与进档流程待实测，macOS 和 Linux 尚未实机验证。
 
+## 第一次安装
+
+无需 PCL、预装 Minecraft 客户端、Java 或 Python。请用拥有正版 Java 版的 Microsoft 账号本人登录。可以把这个仓库地址交给 Agent，说「请安装双城初遇，装好先问我是否打开」。[从零安装](HANDOFF.md)包含三个平台的 Prism 来源、Java 自动管理和免 Python 安装方式。
+
 ## 用 Prism Launcher 导入
 
-1. 从 [Prism 官网](https://prismlauncher.org/download/)获取启动器，在启动器内自行登录拥有游戏的 Microsoft 账号。为此实例选择 64 位 Java 21。
-2. 核对下载的 ZIP。Windows 可用 PowerShell 执行下方命令，结果应与表中 ZIP 一致。保留压缩格式。
+1. 从 [Prism 官网](https://prismlauncher.org/download/)获取启动器，在启动器内自行登录拥有游戏的 Microsoft 账号。优先让 Prism 自动检测和下载 Java，或为此实例选择 64 位 Java 21。
+2. 核对下载的 ZIP。Windows 可用下方 PowerShell 命令。macOS 用 `shasum -a 256`，Linux 用 `sha256sum`，后接文件路径。校验不符就停止。保留压缩格式。
 3. 在 Prism 添加实例，选择导入，选中 ZIP 并使用全新的实例目录。**不要合并进已有世界或复制旧存档**。若用过同一版本，直接选择原实例即可续玩。
-4. 启动前在编辑实例中核对版本和下方两个 Java 参数。部分启动器导入时会清除自定义参数，若缺失，在该实例的 Java 设置中启用 JVM 参数覆盖并填入整行。只改此实例。
+4. 用同一方法核对 mods 里的 JAR 与下表相符。启动前在编辑实例中核对版本和下方两个 Java 参数。部分启动器导入时会清除自定义参数，若缺失，在该实例的 Java 设置中启用 JVM 参数覆盖并填入整行。只改此实例。
 5. 准备好后双击实例。首次启动由 Prism 下载所需文件。完成游戏首次设置后等待自动进入前哨。若停在主菜单，退出并检查参数，手建普通世界不会激活试玩。按 Esc 保存退出，再关闭游戏。下次启动同一实例会读取其中的 `saves/Farroads`。
 
 ~~~powershell
