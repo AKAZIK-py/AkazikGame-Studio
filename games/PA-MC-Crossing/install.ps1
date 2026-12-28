@@ -11,16 +11,16 @@ if (-not $Instances) {
 }
 $root = Get-Item -LiteralPath $Instances
 if (-not ($root -is [IO.DirectoryInfo])) { throw 'Expected an existing Prism instances directory.' }
-$name = 'Crossing-aabd9dec1609'
+$name = 'Crossing-cb71cb477428'
 $dest = Join-Path $root.FullName $name
 if (Test-Path -LiteralPath $dest) { throw "Already exists, left untouched: $dest" }
 
 Add-Type -AssemblyName System.IO.Compression.FileSystem
 Add-Type -AssemblyName System.IO.Compression
-$url = 'https://github.com/AKAZIK-py/AkazikGame-Studio/releases/download/crossing-v0.2.0-aabd9dec1609/Crossing-aabd9dec1609-Prism.zip'
-$zipHash = 'dd24eea90dd49dc9294914a9add7eb75c5b4a0f4ca9777a492de98eaf28e4a3b'
-$jarHash = '90946d189fd40bb6e1ed8336606c2f466038327b6ebe7994a600a495e748c909'
-$jar = '.minecraft/mods/farroads-0.1-aabd9dec1609.jar'
+$url = 'https://github.com/AKAZIK-py/AkazikGame-Studio/releases/download/crossing-v0.3.0-cb71cb477428/Crossing-cb71cb477428-Prism.zip'
+$zipHash = 'ffcb4fe7571360e8b3e4c0ec3cd47a7d415016f370e2beec8b0ad3227ffad0df'
+$jarHash = '66db53959ac68c59c19a1805b80521995b562879b3f00365c7500d8c25853774'
+$jar = '.minecraft/mods/farroads-0.1-cb71cb477428.jar'
 if ($Archive) {
     $stream = [IO.File]::OpenRead((Get-Item -LiteralPath $Archive).FullName)
 } else {

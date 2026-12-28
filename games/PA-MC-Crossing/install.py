@@ -6,12 +6,12 @@ from pathlib import Path
 import urllib.request
 import zipfile
 
-NAME = "Crossing-aabd9dec1609"
+NAME = "Crossing-cb71cb477428"
 URL = ("https://github.com/AKAZIK-py/AkazikGame-Studio/releases/download/"
-       "crossing-v0.2.0-aabd9dec1609/Crossing-aabd9dec1609-Prism.zip")
-ZIP_SHA = "dd24eea90dd49dc9294914a9add7eb75c5b4a0f4ca9777a492de98eaf28e4a3b"
-JAR_SHA = "90946d189fd40bb6e1ed8336606c2f466038327b6ebe7994a600a495e748c909"
-JAR = ".minecraft/mods/farroads-0.1-aabd9dec1609.jar"
+       "crossing-v0.3.0-cb71cb477428/Crossing-cb71cb477428-Prism.zip")
+ZIP_SHA = "ffcb4fe7571360e8b3e4c0ec3cd47a7d415016f370e2beec8b0ad3227ffad0df"
+JAR_SHA = "66db53959ac68c59c19a1805b80521995b562879b3f00365c7500d8c25853774"
+JAR = ".minecraft/mods/farroads-0.1-cb71cb477428.jar"
 
 
 def main():
