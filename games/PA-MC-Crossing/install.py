@@ -6,12 +6,12 @@ from pathlib import Path
 import urllib.request
 import zipfile
 
-NAME = "Crossing-fdbcf83cbcb1"
+NAME = "Crossing-aabd9dec1609"
 URL = ("https://github.com/AKAZIK-py/AkazikGame-Studio/releases/download/"
-       "crossing-v0.1.0-fdbcf83cbcb1/Crossing-fdbcf83cbcb1-Prism.zip")
-ZIP_SHA = "f8293432a4c943ef78f9391440286568d4e5e6aca16bb8ee6bdd18a2ad6bf830"
-JAR_SHA = "1ca416cfaa790fa0ccd34fd92cb38a20f871ac70ec998af9eb23f99c86fac5dd"
-JAR = ".minecraft/mods/farroads-0.1-fdbcf83cbcb1.jar"
+       "crossing-v0.2.0-aabd9dec1609/Crossing-aabd9dec1609-Prism.zip")
+ZIP_SHA = "dd24eea90dd49dc9294914a9add7eb75c5b4a0f4ca9777a492de98eaf28e4a3b"
+JAR_SHA = "90946d189fd40bb6e1ed8336606c2f466038327b6ebe7994a600a495e748c909"
+JAR = ".minecraft/mods/farroads-0.1-aabd9dec1609.jar"
 
 
 def main():
@@ -25,7 +25,7 @@ def main():
         raise SystemExit(f"Already exists, left untouched: {dest}")
     with (args.archive.open("rb") if args.archive else
           urllib.request.urlopen(URL, timeout=60)) as source:
-        data = source.read(2_000_000)
+        data = source.read(10_000_000)
     if hashlib.sha256(data).hexdigest() != ZIP_SHA:
         raise SystemExit("Release ZIP SHA-256 mismatch")
     with zipfile.ZipFile(io.BytesIO(data)) as package:

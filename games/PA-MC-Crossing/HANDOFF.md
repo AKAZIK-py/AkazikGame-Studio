@@ -1,4 +1,4 @@
-# 双城初遇 · 从空白电脑到安装完成
+# 山河来信 · 从空白电脑到安装完成（V2 试玩 · 0.2.0）
 
 **玩家只需拥有正版 Minecraft Java 版并亲自登录 Microsoft 账号。** 无需 PCL、预装 Minecraft 客户端、预装 Java 或 Python。需要联网和 Prism Launcher。首次获准启动后，Prism 会准备游戏与加载器。非官方模组，未经 Mojang 或 Microsoft 批准，与两者均无关联。
 
@@ -22,19 +22,19 @@
 
 从 Prism 的实例文件夹设置确认实际目录和写权限，参考[各平台数据位置](https://prismlauncher.org/wiki/getting-started/data-location/)。不要猜路径或创建第二个 Prism 配置。找不到实例根时走界面导入。同名实例已存在时仅核对，匹配就保留并报告已安装，不匹配就停止。绝不合并或替换。
 
-[固定试玩 ZIP](https://github.com/AKAZIK-py/AkazikGame-Studio/releases/download/crossing-v0.1.0-fdbcf83cbcb1/Crossing-fdbcf83cbcb1-Prism.zip) · [玩家说明](README.md)。所有路径使用同一包。下载脚本先保存、查验，再执行。使用下方链接的原始文件以避免 Git 改写换行。任何校验失败立即停止，不跳过证书验证。
+[固定试玩 ZIP](https://github.com/AKAZIK-py/AkazikGame-Studio/releases/download/crossing-v0.2.0-aabd9dec1609/Crossing-aabd9dec1609-Prism.zip) · [玩家说明](README.md)。所有路径使用同一包。下载脚本先保存、查验，再执行。使用下方链接的原始文件以避免 Git 改写换行。任何校验失败立即停止，不跳过证书验证。
 
 | 文件 | SHA-256 |
 | --- | --- |
-| [install.ps1](https://raw.githubusercontent.com/AKAZIK-py/AkazikGame-Studio/ad3e4e9e58e3105be8fa17fd91ca4cc127920044/games/PA-MC-Crossing/install.ps1) | `cfcb1fd83531f5d2dd674eb796a96b20c1398f73488ef1dfaac5ba55e8dd5c89` |
-| [install.py](https://raw.githubusercontent.com/AKAZIK-py/AkazikGame-Studio/crossing-v0.1.0-fdbcf83cbcb1/games/PA-MC-Crossing/install.py) | `846834f19cb42f5a8a6a50126b24c13a08749e20f0860923ead73edb8686969e` |
-| Crossing-fdbcf83cbcb1-Prism.zip | `f8293432a4c943ef78f9391440286568d4e5e6aca16bb8ee6bdd18a2ad6bf830` |
-| farroads-0.1-fdbcf83cbcb1.jar | `1ca416cfaa790fa0ccd34fd92cb38a20f871ac70ec998af9eb23f99c86fac5dd` |
+| [install.ps1](https://raw.githubusercontent.com/AKAZIK-py/AkazikGame-Studio/crossing-v0.2.0-aabd9dec1609/games/PA-MC-Crossing/install.ps1) | `bcae523392c39f89293be4bc748134bff87f2a30a90d293509fcbd970432a7b6` |
+| [install.py](https://raw.githubusercontent.com/AKAZIK-py/AkazikGame-Studio/crossing-v0.2.0-aabd9dec1609/games/PA-MC-Crossing/install.py) | `ce2aabeafddb39648f7c6586679d7028993d93608c7e1b62e3e44a345cc18969` |
+| Crossing-aabd9dec1609-Prism.zip | `dd24eea90dd49dc9294914a9add7eb75c5b4a0f4ca9777a492de98eaf28e4a3b` |
+| farroads-0.1-aabd9dec1609.jar | `90946d189fd40bb6e1ed8336606c2f466038327b6ebe7994a600a495e748c909` |
 
 **Windows 无 Python**　在脚本目录执行以下 PowerShell 命令，把占位符替换为已确认的目录。无参数运行脚本仅显示指引。系统禁止脚本时走界面导入，不绕过执行策略。
 
 ~~~powershell
-if ((Get-FileHash -LiteralPath .\install.ps1 -Algorithm SHA256).Hash -ne 'cfcb1fd83531f5d2dd674eb796a96b20c1398f73488ef1dfaac5ba55e8dd5c89') { throw 'Unexpected install.ps1' } else { .\install.ps1 -Instances '<Prism 实例根目录>' }
+if ((Get-FileHash -LiteralPath .\install.ps1 -Algorithm SHA256).Hash -ne 'bcae523392c39f89293be4bc748134bff87f2a30a90d293509fcbd970432a7b6') { throw 'Unexpected install.ps1' } else { .\install.ps1 -Instances '<Prism 实例根目录>' }
 ~~~
 
 **已有 Python 3.9+**　核对脚本后运行 `python3 install.py --instances "<Prism 实例根目录>"`，Windows 可用 `py -3`。两种脚本都会下载、核对 ZIP 与 JAR 并回读文件。已有 ZIP 可分别追加 `-Archive "ZIP路径"` 或 `--archive "ZIP路径"`。
@@ -43,12 +43,12 @@ if ((Get-FileHash -LiteralPath .\install.ps1 -Algorithm SHA256).Hash -ne 'cfcb1f
 
 ## 3　核验成功再问玩家
 
-在新实例检查 Minecraft 1.21.1、NeoForge 21.1.219、mods 中唯一的玩家 JAR 和空白存档。脚本创建的目录名为 `Crossing-fdbcf83cbcb1`。检查 `mmc-pack.json` 与 `instance.cfg`，确保启用 `OverrideJavaArgs`，`JvmArgs` 为下列整行。界面导入若清掉参数，只在本次新建实例的 Java 设置中恢复并回读。
+在新实例检查 Minecraft 1.21.1、NeoForge 21.1.268、mods 中唯一的玩家 JAR 和空白存档。脚本创建的目录名为 `Crossing-aabd9dec1609`。检查 `mmc-pack.json` 与 `instance.cfg`，确保启用 `OverrideJavaArgs`，`JvmArgs` 为下列整行。界面导入若清掉参数，只在本次新建实例的 Java 设置中恢复并回读。
 
 ~~~text
--Dfarroads.launch=true -Dfarroads.build=fdbcf83cbcb1
+-Dfarroads.launch=true -Dfarroads.v0=true -Dfarroads.build=aabd9dec1609
 ~~~
 
-报告实例路径、校验、Java 状态和首次联网下载事项。只有实例核验通过、玩家登录就绪且 Java 21 可用或能自动获取时才问 **「安装好了，要现在打开游戏吗？」** 等到明确同意后才用 Prism 启动这一个实例。看到前哨或成功续档后才能报告进档成功。故障时只给脱敏摘要。
+报告实例路径、校验、Java 状态和首次联网下载事项。只有实例核验通过、玩家登录就绪且 Java 21 可用或能自动获取时才问 **「安装好了，要现在打开游戏吗？」** 等到明确同意后才用 Prism 启动这一个实例。看到重生舱建身画面（或成功续档 `saves/Farroads-V0`）后才能报告进档成功。故障时只给脱敏摘要。
 
-Windows 已在隔离目录验证脚本安装。真实启动器安装、正版登录、实际进档及 macOS、Linux 实机均未验证。
+Windows 已在隔离目录验证脚本安装及裸 NeoForge 21.1.268 自然主世界自动首建（0 报错）。真实 Prism 启动器正版登录、以及 macOS、Linux 实机均未验证。

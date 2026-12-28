@@ -6,7 +6,7 @@
 
 | 人类说的 | 读并执行 | 本机可玩 |
 |---|---|---|
-| 双城初遇 / 山河来信 / PA-MC 试玩 / Crossing | [从零安装 · fdbcf83cbcb1](games/PA-MC-Crossing/HANDOFF.md) | Prism 独立实例。先安装核验，等玩家同意才启动。 |
+| 双城初遇 / 山河来信 / PA-MC 试玩 / Crossing | [从零安装 · aabd9dec1609 (V2)](games/PA-MC-Crossing/HANDOFF.md) | Prism 独立实例。先安装核验，等玩家同意才启动。 |
 | 纸境 / INKBOUND / inkbound | [`games/inkbound/HANDOFF.md`](games/inkbound/HANDOFF.md) | 是。固定 `http://127.0.0.1:8787` |
 | V-Tacit / 自走棋 / autochess | 本文「V-Tacit」一节 | 否。需要 Godot 4.6 编辑器，没有本地网页端口 |
 
